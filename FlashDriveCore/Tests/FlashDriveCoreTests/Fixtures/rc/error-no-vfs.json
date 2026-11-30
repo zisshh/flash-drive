@@ -1,0 +1,6 @@
+{
+ "error": "no VFS active and \"fs\" parameter not supplied",
+ "input": {},
+ "path": "vfs/stats",
+ "status": 500
+}

@@ -1,0 +1,8 @@
+{
+ "_fixture": "Google Drive operations/about, built by hand in the key set rclone's Drive backend reports for `about` (total, used, trashed, other, free; 08 D6). Not captured live from rc: UNVERIFIED here (01 §3.4). free = total - used - other",
+ "free": 8589934592,
+ "other": 2147483648,
+ "total": 16106127360,
+ "trashed": 104857600,
+ "used": 5368709120
+}

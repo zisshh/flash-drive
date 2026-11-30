@@ -1,0 +1,13 @@
+{
+ "queue": [
+  {
+   "name": "first20.bin",
+   "id": 1,
+   "size": 20971520,
+   "expiry": 59.986160333,
+   "tries": 0,
+   "delay": 60,
+   "uploading": false
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"time":"2026-11-27T14:58:26.197693+05:30","level":"info","msg":"Using --user capuser --pass XXXX as authenticated user","source":"http/middleware.go:95"}
+{"time":"2026-11-27T14:58:26.198269+05:30","level":"notice","msg":"Serving remote control on http://127.0.0.1:62904/","source":"rcserver/rcserver.go:124"}
+{"time":"2026-11-27T14:58:26.199228+05:30","level":"info","msg":"poll-interval is not supported by this remote","object":"Local file system at /Users/tester/capture/data","objectType":"*local.Fs","source":"vfs/vfs.go:258"}
+{"time":"2026-11-27T14:58:26.200486+05:30","level":"notice","msg":"NFS Server running at 127.0.0.1:62905\n","source":"nfs/server.go:63"}
+{"time":"2026-11-27T14:58:26.200516+05:30","level":"info","msg":"vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)","object":"Local file system at /Users/tester/capture/data","objectType":"*local.Fs","source":"vfscache/cache.go:848"}
+{"time":"2026-11-27T14:58:26.376667+05:30","level":"info","msg":"unmount detected","source":"nfs/handler.go:148"}
+{"time":"2026-11-27T14:58:26.376794+05:30","level":"notice","msg":"Unmounted rclone mount","object":"/Users/tester/capture/mnt/d","objectType":"string","source":"mountlib/mount.go:431"}

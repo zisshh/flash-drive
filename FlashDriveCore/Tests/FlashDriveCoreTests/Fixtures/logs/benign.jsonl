@@ -1,0 +1,11 @@
+{"time":"2026-11-27T13:25:55.081204+05:30","level":"notice","msg":"Serving remote control on http://127.0.0.1:53111/","source":"rcserver/rcserver.go:124"}
+{"time":"2026-11-27T13:25:55.093517+05:30","level":"notice","msg":"NFS Server running at 127.0.0.1:53112\n","source":"nfs/server.go:63"}
+{"time":"2026-11-27T13:26:02.410937+05:30","level":"info","msg":"vfs cache: queuing for upload in 5s","source":"vfscache/item.go:832","object":"first20.bin","objectType":"*vfs.File"}
+{"time":"2026-11-27T13:26:07.512004+05:30","level":"info","msg":"Copied (new)","source":"operations/copy.go:387","object":"first20.bin","objectType":"*local.Object","size":20971520}
+{"time":"2026-11-27T13:26:07.512311+05:30","level":"info","msg":"vfs cache: upload succeeded try #1","source":"writeback/writeback.go:382","object":"first20.bin","objectType":"*vfs.File"}
+{"time":"2026-11-27T13:26:09.002141+05:30","level":"info","msg":"Copied (replaced existing)","source":"operations/copy.go:387","object":"IMG_4290.jpg","objectType":"*local.Object","size":429}
+{"time":"2026-11-27T13:26:11.774420+05:30","level":"info","msg":"127.0.0.1:53111: Unauthorized request from flashdrive-rc-user","source":"http/middleware.go:54"}
+{"time":"2026-11-27T13:26:20.130052+05:30","level":"info","msg":"Signal received: terminated","source":"atexit/atexit.go:51"}
+{"time":"2026-11-27T13:26:20.301776+05:30","level":"notice","msg":"Unmounted rclone mount","source":"mountlib/mount.go:431"}
+{"time":"2026-11-27T13:26:20.302003+05:30","level":"info","msg":"Exiting...","source":"atexit/atexit.go:53"}
+DEBUG : Setting --rc-pass "FIXTURE-SECRET-1" from environment variable RCLONE_RC_PASS=FIXTURE-SECRET-1

@@ -1,0 +1,72 @@
+# Route c1 for a Google Drive remote gdrive "Google Drive" (§4.2, 07 D6/D7): Drive's change polling gives --dir-cache-time 1000h and --poll-interval 30s, plus --drive-chunk-size 64M.
+# Written by hand from 01-architecture.md §4. One argv element per line: no shell is involved, so nothing is quoted.
+# Inputs (MountCommandBuilderTests.GoldenCase): home /Users/tester, AppPaths.standard(home:), mountRoot /Users/tester/FlashDrive,
+# rclone /usr/local/bin/rclone, helper /Applications/FlashDrive.app/Contents/MacOS/FlashDrive, rc 127.0.0.1:50123, default settings.
+[executable]
+/usr/local/bin/rclone
+# Not a flag: ProcessSpec.qualityOfService, so rclone never runs at background priority (07 D17, design §14 Δ20).
+[qualityOfService]
+userInitiated
+[arguments]
+mount
+gdrive:
+/Users/tester/FlashDrive/Google Drive
+--config
+/Users/tester/Library/Application Support/com.example.flashdrive/remotes/gdrive.conf
+--password-command
+/Applications/FlashDrive.app/Contents/MacOS/FlashDrive --rclone-config-password
+--ask-password=false
+--cache-dir
+/Users/tester/Library/Application Support/com.example.flashdrive/vfs-cache
+-o
+backend=fskit
+-o
+location=Google Drive
+--volname
+Google Drive
+--vfs-cache-mode
+full
+--vfs-cache-max-size
+2G
+--vfs-cache-min-free-space
+5G
+--vfs-cache-max-age
+15m
+--vfs-cache-poll-interval
+30s
+--vfs-read-ahead
+64M
+--buffer-size
+16M
+--vfs-write-back
+5s
+--dir-cache-time
+1000h
+--poll-interval
+30s
+--drive-chunk-size
+64M
+--exclude
+._*
+--exclude
+.DS_Store
+--rc
+--rc-addr
+127.0.0.1:50123
+--log-file
+/Users/tester/Library/Logs/com.example.flashdrive/gdrive.log
+--log-level
+INFO
+--use-json-log
+--log-file-max-size
+10M
+--log-file-max-backups
+3
+[environment]
+CGOFUSE_LIBFUSE_PATH=/usr/local/lib/libfuse-t.dylib
+HOME=/Users/tester
+LANG=en_US.UTF-8
+PATH=/usr/bin:/bin:/usr/sbin:/sbin
+RCLONE_RC_PASS=FIXTURE-SECRET-RC-PASS
+RCLONE_RC_USER=FIXTURE-RC-USER
+TMPDIR=/var/folders/zz/tester/T

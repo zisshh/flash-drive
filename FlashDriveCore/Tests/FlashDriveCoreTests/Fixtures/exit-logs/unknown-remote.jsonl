@@ -1,0 +1,3 @@
+{"time":"2026-11-27T14:58:24.571238+05:30","level":"info","msg":"Using --user capuser --pass XXXX as authenticated user","source":"http/middleware.go:95"}
+{"time":"2026-11-27T14:58:24.571881+05:30","level":"notice","msg":"Serving remote control on http://127.0.0.1:62895/","source":"rcserver/rcserver.go:124"}
+{"time":"2026-11-27T14:58:24.573774+05:30","level":"critical","msg":"Failed to create file system for \"nosuchremote:\": didn't find section in config file (\"nosuchremote\")","source":"cmd/cmd.go:148"}

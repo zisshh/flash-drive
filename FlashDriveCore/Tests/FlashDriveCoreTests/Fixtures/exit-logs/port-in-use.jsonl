@@ -1,0 +1,2 @@
+{"time":"2026-11-27T14:58:24.473353+05:30","level":"info","msg":"Using --user capuser --pass XXXX as authenticated user","source":"http/middleware.go:95"}
+{"time":"2026-11-27T14:58:24.476383+05:30","level":"critical","msg":"Failed to start remote control: failed to init server: listen tcp 127.0.0.1:62892: bind: address already in use","source":"cmd/cmd.go:448"}

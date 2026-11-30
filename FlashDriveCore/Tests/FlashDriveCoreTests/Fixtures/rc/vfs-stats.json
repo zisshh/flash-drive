@@ -1,0 +1,26 @@
+{
+ "diskCache": {
+  "bytesUsed": 144703488,
+  "erroredFiles": 0,
+  "files": 9,
+  "hashType": 1,
+  "outOfSpace": false,
+  "path": "/private/tmp/fdprobe/cache-cli/vfs/local/private/tmp/fdprobe/data",
+  "pathMeta": "/private/tmp/fdprobe/cache-cli/vfsMeta/local/private/tmp/fdprobe/data",
+  "uploadsInProgress": 0,
+  "uploadsQueued": 0
+ },
+ "fs": "/private/tmp/fdprobe/data",
+ "inUse": 1,
+ "metadataCache": {
+  "dirs": 2,
+  "files": 12
+ },
+ "opt": {
+  "CacheMode": 3,
+  "WriteBack": 5000000000,
+  "DirCacheTime": 300000000000,
+  "CacheMaxSize": -1,
+  "ReadAhead": 0
+ }
+}

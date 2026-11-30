@@ -1,0 +1,8 @@
+rclone v1.65.2
+- os/version: darwin 27.0 (64 bit)
+- os/kernel: 27.0.0 (arm64)
+- os/type: darwin
+- os/arch: arm64 (ARMv8 compatible)
+- go/version: go1.21.6
+- go/linking: dynamic
+- go/tags: cmount

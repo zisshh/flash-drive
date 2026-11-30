@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "indentation": { "spaces": 4 },
+  "lineLength": 140,
+  "maximumBlankLines": 1,
+  "respectsExistingLineBreaks": true,
+  "lineBreakBeforeEachArgument": false,
+  "multiElementCollectionTrailingCommas": false,
+  "rules": {
+    "OneCasePerLine": false,
+    "ReplaceForEachWithForLoop": false,
+    "AlwaysUseLowerCamelCase": false,
+    "UseSynthesizedInitializer": false
+  }
+}

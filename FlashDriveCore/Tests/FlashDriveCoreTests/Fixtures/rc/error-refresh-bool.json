@@ -1,0 +1,8 @@
+{
+ "error": "value must be string \"recursive\"=true",
+ "input": {
+  "recursive": true
+ },
+ "path": "vfs/refresh",
+ "status": 500
+}

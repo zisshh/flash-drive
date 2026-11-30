@@ -1,0 +1,58 @@
+# xcodegen spec for FlashDrive (01-architecture.md §2). Generate with scripts/bootstrap.sh.
+# The generated FlashDrive.xcodeproj is git-ignored; this file is the source of truth.
+name: FlashDrive
+
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+
+packages:
+  FlashDriveCore:
+    path: FlashDriveCore
+
+targets:
+  FlashDrive:
+    type: application
+    platform: macOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: App/Sources
+      - path: App/Resources
+    dependencies:
+      - package: FlashDriveCore
+        product: FlashDriveCore
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_NAME: FlashDrive
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.flashdrive
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: FlashDrive
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        # Menu-bar only: no Dock icon, no app menu.
+        INFOPLIST_KEY_LSUIElement: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        # Ad-hoc signing (00 §2: no signing identities on this Mac).
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+        PROVISIONING_PROFILE_SPECIFIER: ""
+        # No sandbox (children would inherit it and could not reach /usr/local/bin, the mount root or FUSE),
+        # no hardened runtime, and no entitlements at all: not even Xcode's injected get-task-allow.
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: NO
+        CODE_SIGN_ENTITLEMENTS: ""
+        CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete

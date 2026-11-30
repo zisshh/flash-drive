@@ -1,0 +1,9 @@
+{
+ "_capture": "03-rc/err-wrong-password.txt: the full HTTP response; the body is text/plain, not JSON",
+ "status": 401,
+ "headers": {
+  "Content-Type": "text/plain",
+  "Www-Authenticate": "Basic realm=\"\""
+ },
+ "body": "401 Unauthorized\n"
+}

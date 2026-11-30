@@ -1,0 +1,75 @@
+# Route a: rclone nfsmount (§4.6) for a local remote photos with rootPath "/Users/tester/Pictures/My Photos": the source is <id>:<rootPath>
+# (a named local remote has no root option, so "photos:" alone would be rclone's working directory). Otherwise as a.golden.txt.
+# Reads (docs/research/12-read-performance-built-in-mode.md, Measured outcome and Several files at once): --vfs-cache-mode full,
+# --vfs-cache-max-age 30s, --vfs-read-ahead 2M and --buffer-size 0, fixed for this route whatever the settings say.
+# Size limit and keep-free follow the settings.
+# Local remote on this route only: --vfs-fast-fingerprint, so the first open does not hash the whole file (3.5 s for 2 GiB; research 12).
+# Written by hand from 01-architecture.md §4. One argv element per line: no shell is involved, so nothing is quoted.
+# Inputs (MountCommandBuilderTests.GoldenCase): home /Users/tester, AppPaths.standard(home:), mountRoot /Users/tester/FlashDrive,
+# rclone /usr/local/bin/rclone, helper /Applications/FlashDrive.app/Contents/MacOS/FlashDrive, rc 127.0.0.1:50123, default settings.
+[executable]
+/usr/local/bin/rclone
+# Not a flag: ProcessSpec.qualityOfService, so rclone never runs at background priority (07 D17, design §14 Δ20).
+[qualityOfService]
+userInitiated
+[arguments]
+nfsmount
+photos:/Users/tester/Pictures/My Photos
+/Users/tester/FlashDrive/Photos
+--addr
+127.0.0.1:0
+--config
+/Users/tester/Library/Application Support/com.example.flashdrive/remotes/photos.conf
+--password-command
+/Applications/FlashDrive.app/Contents/MacOS/FlashDrive --rclone-config-password
+--ask-password=false
+--cache-dir
+/Users/tester/Library/Application Support/com.example.flashdrive/vfs-cache
+-o
+nobrowse
+--volname
+Photos
+--vfs-cache-mode
+full
+--vfs-cache-max-size
+2G
+--vfs-cache-min-free-space
+5G
+--vfs-cache-max-age
+30s
+--vfs-cache-poll-interval
+30s
+--vfs-read-ahead
+2M
+--buffer-size
+0
+--vfs-write-back
+30s
+--dir-cache-time
+5m
+--poll-interval
+1m
+--vfs-fast-fingerprint
+--exclude
+._*
+--exclude
+.DS_Store
+--rc
+--rc-addr
+127.0.0.1:50123
+--log-file
+/Users/tester/Library/Logs/com.example.flashdrive/photos.log
+--log-level
+INFO
+--use-json-log
+--log-file-max-size
+10M
+--log-file-max-backups
+3
+[environment]
+HOME=/Users/tester
+LANG=en_US.UTF-8
+PATH=/usr/bin:/bin:/usr/sbin:/sbin
+RCLONE_RC_PASS=FIXTURE-SECRET-RC-PASS
+RCLONE_RC_USER=FIXTURE-RC-USER
+TMPDIR=/var/folders/zz/tester/T

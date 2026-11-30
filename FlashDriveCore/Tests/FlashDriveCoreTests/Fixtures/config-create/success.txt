@@ -1,0 +1,7 @@
+[gd]
+type = drive
+client_id = 123456789012-fixture.apps.googleusercontent.com
+client_secret = FIXTURE-SECRET-1
+scope = drive
+token = {"access_token":"FIXTURE-SECRET-2","token_type":"Bearer","refresh_token":"FIXTURE-SECRET-3","expiry":"2026-11-27T13:00:00.000000+00:00"}
+team_drive =

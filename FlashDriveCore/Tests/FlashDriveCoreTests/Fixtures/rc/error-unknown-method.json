@@ -1,0 +1,6 @@
+{
+ "error": "couldn't find method \"core/nosuch\"",
+ "input": {},
+ "path": "core/nosuch",
+ "status": 404
+}

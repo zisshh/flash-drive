@@ -1,0 +1,5 @@
+     com.apple.fskit.msdos((null))	848E0003-CF81-5F93-B43A-9F8929BDFBFE	2026-09-15 22:14:53 +0000	/System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex
+     com.example.other.fsmodule(1.0.0)	00000000-0000-4000-8000-000000000001	2026-11-27 07:22:44 +0000	/Applications/Example Other.app/Contents/Extensions/ExampleOtherFS.appex
+     com.apple.fskit.exfat((null))	DCEF32E5-95E0-5B2E-AB43-ECD18E9EBD4D	2026-09-15 22:14:54 +0000	/System/Library/ExtensionKit/Extensions/com.apple.fskit.exfat.appex
+     com.apple.fskit.ftp((null))	641ACE8D-D56F-5021-BA4F-A821DBDDAF2A	2026-09-15 22:14:43 +0000	/System/Library/ExtensionKit/Extensions/com.apple.fskit.ftp.appex
+ (4 plug-ins)

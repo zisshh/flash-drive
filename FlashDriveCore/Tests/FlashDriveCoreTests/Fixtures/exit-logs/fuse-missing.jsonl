@@ -1,0 +1,5 @@
+{"time":"2026-11-27T14:58:25.386598+05:30","level":"info","msg":"Using --user capuser --pass XXXX as authenticated user","source":"http/middleware.go:95"}
+{"time":"2026-11-27T14:58:25.387334+05:30","level":"notice","msg":"Serving remote control on http://127.0.0.1:62898/","source":"rcserver/rcserver.go:124"}
+{"time":"2026-11-27T14:58:25.38866+05:30","level":"info","msg":"poll-interval is not supported by this remote","object":"Local file system at /Users/tester/capture/data","objectType":"*local.Fs","source":"vfs/vfs.go:258"}
+{"time":"2026-11-27T14:58:25.389787+05:30","level":"info","msg":"vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)","object":"Local file system at /Users/tester/capture/data","objectType":"*local.Fs","source":"vfscache/cache.go:848"}
+{"time":"2026-11-27T14:58:25.390833+05:30","level":"critical","msg":"Fatal error: failed to mount FUSE fs: mount stopped before calling Init: mount failed: cgofuse: cannot find FUSE","source":"mountlib/mount.go:339"}

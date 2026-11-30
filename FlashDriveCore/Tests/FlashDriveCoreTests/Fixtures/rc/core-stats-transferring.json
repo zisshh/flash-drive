@@ -1,0 +1,43 @@
+{
+ "_fixture": "nfs1-core-stats-after-write.txt plus lastError and transferring in the shape rc help documents (03-rc/rc-list.txt, core/stats); transferring was never observed live",
+ "bytes": 18870272,
+ "checks": 0,
+ "deletedDirs": 0,
+ "deletes": 0,
+ "elapsedTime": 74.50934225,
+ "errors": 1,
+ "eta": 12,
+ "fatalError": false,
+ "lastError": "upload failed: couldn't connect",
+ "listed": 4,
+ "renames": 0,
+ "retryError": true,
+ "serverSideCopies": 0,
+ "serverSideCopyBytes": 0,
+ "serverSideMoveBytes": 0,
+ "serverSideMoves": 0,
+ "speed": 418587.28778259817,
+ "totalBytes": 39841792,
+ "totalChecks": 0,
+ "totalTransfers": 4,
+ "transferTime": 5.014953751,
+ "transfers": 3,
+ "updatedDirs": 0,
+ "transferring": [
+  {
+   "bytes": 10485760,
+   "eta": 25,
+   "group": "global_stats",
+   "name": "first20.bin",
+   "percentage": 50,
+   "size": 20971520,
+   "speed": 418587.28778259817,
+   "speedAvg": 401234.5
+  },
+  {
+   "bytes": 0,
+   "name": "queued.bin",
+   "size": 1048576
+  }
+ ]
+}

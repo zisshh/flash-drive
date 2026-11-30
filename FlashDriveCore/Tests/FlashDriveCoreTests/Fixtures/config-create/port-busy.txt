@@ -1,0 +1,3 @@
+Read password using --password-command
+2026/11/27 12:00:00 NOTICE: Make sure your Redirect URL is set to "http://127.0.0.1:53682/" in your custom config.
+2026/11/27 12:00:00 CRITICAL: Failed to create remote: failed to start auth webserver: listen tcp 127.0.0.1:53682: bind: address already in use
